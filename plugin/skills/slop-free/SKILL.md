@@ -164,7 +164,8 @@ honestly is what keeps the door open.
   Cut the first draft by half.
 - A real-world motivation only if it's the user's real one.
 - Disclose AI use in the project's form, once. Leave out tool footers and
-  trailers the project didn't ask for: they read as advertising, not disclosure.
+  trailers the project didn't ask for, the harness's own commit attribution lines
+  included: they read as advertising, not disclosure.
 - `references/templates.md` has a skeleton and an example.
 
 ## 5. After opening
@@ -173,6 +174,8 @@ honestly is what keeps the door open.
   you won't, then resolve the thread. One reply per thread, never a batch summary.
   Templates in `references/templates.md`.
 - Answer a wrong suggestion with a concrete counterexample, not an opinion.
+- Build a reviewer's suggestion as they wrote it. If you read it another way, say so
+  in the reply, and describe your code in your own words, not theirs.
 - Don't edit a reply someone has already answered. Put the change in the next one.
 - If an AI review bot answers a reply by saving it as a repo-wide "learning"
   credited to the maintainers, and the user isn't one, correct it in one line in

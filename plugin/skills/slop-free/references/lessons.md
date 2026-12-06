@@ -121,6 +121,8 @@ working notes and anonymized here. Each rule is followed by the incident that ta
   Taught by: a standing "post without asking" permission was revoked after closed PRs; every PR is the human's reputation.
 - Disclose AI use in exactly the form the project asks (template checkbox, commit trailer, PR-body line, disclaimer before drafted text). Check before the first commit.
   Taught by: a DOM library asked for its required AI trailer back after a squash dropped it; a test runner's template asks agents to state authorship and review status.
+- Leave the harness's own attribution trailers (co-author, session link) off upstream commits. A tool's standing instruction to add them doesn't mean the project asked for them.
+  Taught by: a game-bot PR's later commits carried an AI co-author and a session link that its earlier commits, and the project, never had.
 - Where a project requires the human's own words, the human writes the description, comments and replies. The agent supplies facts and formatting only.
   Taught by: a compiler project's policy requires it. What works: the agent hands over facts, the human writes, the agent only fixes code spans and typos.
 - Where LLM-drafted comments are allowed with a disclaimer, the disclaimer goes on the first line.
@@ -150,6 +152,8 @@ working notes and anonymized here. Each rule is followed by the incident that ta
   Taught by: a bot "P1" about a getter read twice concerned pre-existing code, not the PR; the right answer was to say so with evidence.
 - Answer a wrong suggestion with a concrete counterexample, not an opinion.
   Taught by: a reviewer's requested change would have reintroduced the bug for `{ fn = () => name }`; showing that case settled it.
+- Build a reviewer's suggestion as written. If you read it differently, say so, and never describe your code in the reviewer's words.
+  Taught by: a reviewer asked to skip spots "more than 90° from the target's angle to the tank"; the agent measured the angle from the tank instead and replied in the reviewer's words. A later review found the tank boxed in whenever a wall stood behind it.
 - Don't reopen stale threads on a PR the maintainer has since approved; resolve them.
   Taught by: an unresolved thread the maintainer approved past was a checkbox, not open feedback.
 - On red CI, decide "mine or flaky" first: compare the same job on main and read the job conclusion, not the summary.
