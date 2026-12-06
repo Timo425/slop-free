@@ -130,6 +130,8 @@ honestly is what keeps the door open.
 - Porting from a reference implementation: don't port its bugs, and say what you
   left out.
 - Keep local workarounds and lockfile churn out of commits.
+- Leave out commit trailers the project didn't ask for, the harness's own
+  attribution lines included: they read as advertising, not disclosure.
 
 ## 3. Verification
 
@@ -163,9 +165,8 @@ honestly is what keeps the door open.
 - Plain and specific: no headers on a few lines, one table at most, no filler.
   Cut the first draft by half.
 - A real-world motivation only if it's the user's real one.
-- Disclose AI use in the project's form, once. Leave out tool footers and
-  trailers the project didn't ask for, the harness's own commit attribution lines
-  included: they read as advertising, not disclosure.
+- Disclose AI use in the project's form, once. Leave out tool footers the project
+  didn't ask for, as with trailers in §2.
 - `references/templates.md` has a skeleton and an example.
 
 ## 5. After opening
@@ -176,6 +177,9 @@ honestly is what keeps the door open.
 - Answer a wrong suggestion with a concrete counterexample, not an opinion.
 - Build a reviewer's suggestion as they wrote it. If you read it another way, say so
   in the reply, and describe your code in your own words, not theirs.
+- A code change made in answer to a review goes through §3 and the project's own
+  checks for updating a PR before it's pushed, as the first push did. Post their
+  output only where the repo's merged PRs do.
 - Don't edit a reply someone has already answered. Put the change in the next one.
 - If an AI review bot answers a reply by saving it as a repo-wide "learning"
   credited to the maintainers, and the user isn't one, correct it in one line in
